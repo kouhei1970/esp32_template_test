@@ -1,0 +1,14 @@
+menu "Project Configuration"
+
+config APP_TEMPLATE_HELLO
+    bool "Enable hello message on boot"
+    default y
+
+config APP_TICK_PERIOD_MS
+    int "Tick print period (ms)"
+    range 50 5000
+    default 1000
+    help
+        printf/ログの周期（ミリ秒）。
+
+endmenu
